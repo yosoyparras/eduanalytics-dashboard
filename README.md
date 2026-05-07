@@ -29,15 +29,15 @@ The application allows users to analyze academic performance, attendance metrics
 
 ## 📷 Dashboard Preview
 
-![Dashboard Preview](assets/Captura de tela 2026-05-07 153648.png)
+![Dashboard Preview](assets/dashboard1.png)
 
-![Performance Charts](assets/Captura de tela 2026-05-07 153657.png)
+![Performance Charts](assets/dashboard2.png)
 
-![Analytics Overview](assets/Captura de tela 2026-05-07 153706.png)
+![Analytics Overview](assets/dashboard3.png)
 
-![Student Data](assets/Captura de tela 2026-05-07 153713.png)
+![Student Data](assets/dashboard4.png)
 
-![Insights Panel](assets/Captura de tela 2026-05-07 153721.png)
+![Insights Panel](assets/dashboard5.png)
 
 ---
 
